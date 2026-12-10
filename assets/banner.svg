@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1117"/>
+      <stop offset="0.5" stop-color="#0d1d24"/>
+      <stop offset="1" stop-color="#08131a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g stroke="#14303a" opacity="0.7">
+    <path d="M0 90H1280M0 180H1280M0 270H1280"/>
+    <path d="M200 0V320M500 0V320M800 0V320M1100 0V320"/>
+  </g>
+  <g transform="translate(80 100)">
+    <rect width="72" height="72" rx="18" fill="url(#accent)"/>
+    <path d="M22 24h28v24H22z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M22 34h28M32 24v24" stroke="#fff" stroke-width="2.5"/>
+    <circle cx="42" cy="44" r="3.5" fill="#fff"/>
+  </g>
+  <text x="176" y="144" fill="#eafcff" font-size="55" font-weight="800" letter-spacing="-1">r2modman</text>
+  <text x="178" y="190" fill="#67e8f9" font-size="30" font-weight="700">ENHANCED</text>
+  <text x="178" y="232" fill="#8fb3bd" font-size="21">Modpack snapshots, dependency graph, offline cache. Thunderstore without the guesswork.</text>
+  <g transform="translate(985 112)">
+    <rect width="215" height="44" rx="22" fill="#0b222b" stroke="#1b4a58"/>
+    <circle cx="26" cy="22" r="7" fill="#22d3ee"/>
+    <text x="46" y="29" fill="#b9e9f4" font-size="16" font-weight="600">v3.2.1 · Thunderstore</text>
+  </g>
+</svg>
