@@ -1,0 +1,28 @@
+name: Dependency conflict
+description: Two mods cannot coexist, or auto-resolve picks a broken set
+title: "[Graph] "
+labels: ["dependency-graph"]
+body:
+  - type: input
+    id: mods
+    attributes:
+      label: Packages involved
+      placeholder: Author-ModA 1.2.0 / Author-ModB 0.9.1
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game + profile
+    validations:
+      required: true
+  - type: textarea
+    id: graph
+    attributes:
+      label: Graph tab output / screenshot
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What versions do work together?
