@@ -1,0 +1,16 @@
+node_modules/
+dist/
+release/
+out/
+*.log
+npm-debug.log*
+
+# Local app data when running from source
+.userdata/
+profiles-local/
+cache-local/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
