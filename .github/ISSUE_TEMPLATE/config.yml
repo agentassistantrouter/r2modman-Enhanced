@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help
+    url: https://github.com/OWNER/r2modman-Enhanced/discussions
+    about: Setup questions, share codes, "is this mod compatible".
+  - name: Upstream r2modmanPlus
+    url: https://github.com/ebkr/r2modmanPlus/issues
+    about: Bugs that also reproduce on vanilla 3.1.44 belong upstream.
+  - name: Thunderstore package issue
+    url: https://thunderstore.io
+    about: Broken package uploads are a store problem, not a client one.
